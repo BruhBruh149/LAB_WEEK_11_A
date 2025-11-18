@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.LAB_WEEK_11_A">
         <activity
-            android:name=".MainActivity"
+            android:name=".SettingsApplication"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
